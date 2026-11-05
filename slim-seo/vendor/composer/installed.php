@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'elightup/slim-seo',
-        'pretty_version' => '4.11.4',
-        'version' => '4.11.4.0',
-        'reference' => '9314667be997d2e493febc5bc44f23217f1d4231',
+        'pretty_version' => '4.11.5',
+        'version' => '4.11.5.0',
+        'reference' => 'abe235e840ecee01a88d83ce200a089cebf64ba4',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'elightup/slim-seo' => array(
-            'pretty_version' => '4.11.4',
-            'version' => '4.11.4.0',
-            'reference' => '9314667be997d2e493febc5bc44f23217f1d4231',
+            'pretty_version' => '4.11.5',
+            'version' => '4.11.5.0',
+            'reference' => 'abe235e840ecee01a88d83ce200a089cebf64ba4',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
